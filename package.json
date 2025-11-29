@@ -1,0 +1,22 @@
+{
+    "name": "websocket-chat-benchmark",
+    "version": "1.0.0",
+    "description": "Minimal WebSocket chat application for serverless comparison research",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "keywords": [
+        "websocket",
+        "chat",
+        "benchmark",
+        "serverless"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+        "minimist": "^1.2.8",
+        "ws": "^8.18.3"
+    }
+}
